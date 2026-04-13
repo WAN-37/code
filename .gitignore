@@ -1,0 +1,5 @@
+# Invalid symlinks (point to Linux paths, unusable on Windows)
+common_python
+kaiwudrl
+tools
+conf/conf
